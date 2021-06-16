@@ -5,7 +5,7 @@ This package is a Julia wrapper over [CryptoCompare]( https://min-api.cryptocomp
 ## Installation
 
 ```julia 
-pkg> add https://github.com/galvanixer/CryptoCompare.jl.git
+pkg> add CryptoCompare
 ```
 
 ## Usage 
@@ -292,5 +292,4 @@ pkg> add https://github.com/galvanixer/CryptoCompare.jl.git
 
 **TO DO:** 
 
-1. Register package at Julia registry
-2. Write unit tests and enable code coverage
+1. Write unit tests and enable code coverage
